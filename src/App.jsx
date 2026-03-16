@@ -3,6 +3,9 @@ import Condition  from './condition'
 import './App.css'
 import Statefun from './state'
 import Bowlercount from './bowler'
+import Reacpfunc from './reacp'
+import Resetvalue from './resetvalue'
+import Displaytext from './displaytext'
 
 function App() {
   const name = 'salam islam kamal'
@@ -10,7 +13,7 @@ function App() {
   return (
     <>
      <h1>Hi React </h1>
-   <Color></Color>
+   {/* <Color></Color>
    <Firstreact>{name}</Firstreact>
    <Data></Data>
    <Singer></Singer>
@@ -20,7 +23,10 @@ function App() {
    
   <Eventclick></Eventclick>
   <Statefun></Statefun>
-  <Bowlercount></Bowlercount>
+  <Bowlercount></Bowlercount> */}
+  <Reacpfunc></Reacpfunc>
+  <Resetvalue></Resetvalue>
+  <Displaytext></Displaytext>
     </>
   
   )

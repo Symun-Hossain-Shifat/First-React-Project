@@ -10,9 +10,9 @@ export default function Bowlercount () {
     }
     return ( 
         <>
-        <h5>bowl : {bowl % 6 === 0? `one over ${bowl}` : `'${bowl}'`}</h5>
+        <h5>bowl : {bowl % 6 === 0? `${bowl/6} over ` : `'${bowl}'`}</h5>
          <button onClick = {Bowl}>bowl count</button>
-        <button onClick = {Nobowl}>bowl count</button>
+        <button onClick = {Nobowl}>Nobowl</button>
         </>
        
     )
